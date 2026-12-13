@@ -44,10 +44,10 @@
 - **Delivery:** Full **Hardhat** + **Next.js / TypeScript** (`wagmi`, `viem`, `RainbowKit`) dApp deployed and verified on Ethereum Sepolia.
 - **Stack:** `TypeScript` · `Next.js` · `Solidity` · `Hardhat` · `OpenZeppelin` · `wagmi / viem`
 
-#### `03` · Institutional & Healthcare Engineering — [ITSO2](https://github.com/LemuelAbellana/ITSO2) · [FHIR](https://github.com/LemuelAbellana/FHIR) · The Guilds · RPIC
+#### `03` · Institutional & Healthcare Engineering — [FHIR](https://github.com/LemuelAbellana/FHIR) · The Guilds · ITSO · RPIC
 *Lead Software Engineer, UIC (`2024–Present`) · Head of System Development, USG (`Apr–Dec 2026`)* · [Leadership](https://portfolio.lemuel-abellana.dev/leadership)
 
-- **University Production Platforms:** Shipped **The Guilds** (*Laravel · Inertia.js · React · MySQL*) for USG Club Fair & OSAD clearance workflows, digitized **ITSO** intellectual property intake and review ([ITSO2](https://github.com/LemuelAbellana/ITSO2), *Laravel · Livewire*), and built the **PAASCU**-aligned **RPIC** research defense and archiving PWA.
+- **University Production Platforms:** Shipped **The Guilds** (*Laravel · Inertia.js · React · MySQL*) for USG Club Fair & OSAD clearance workflows, digitized **ITSO** intellectual property intake and review (*Laravel · Livewire*), and built the **PAASCU**-aligned **RPIC** research defense and archiving PWA.
 - **Healthcare Interoperability:** Built an **HL7 FHIR R4** patient intake and transmission service ([FHIR](https://github.com/LemuelAbellana/FHIR)) featuring encrypted Eloquent attributes, append-only audit trails, and automated **PHPStan** + **Pint** CI checks.
 - **Stack:** `PHP` · `Laravel` · `Livewire` · `Inertia.js` · `React` · `TypeScript` · `HL7 FHIR R4` · `MySQL`
 
