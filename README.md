@@ -1,52 +1,66 @@
 <div align="center">
   <a href="https://portfolio.lemuel-abellana.dev/">
-    <img width="100%" src="assets/header.svg" alt="Lemuel G. Abellana — Full-Stack & Applied AI Engineer" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg" />
+      <img width="100%" src="assets/header-light.svg" alt="Lemuel G. Abellana — Full-Stack and Applied AI Engineer" />
+    </picture>
   </a>
 </div>
 
 <p align="center">
   <a href="https://portfolio.lemuel-abellana.dev/"><strong>Portfolio</strong></a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://portfolio.lemuel-abellana.dev/download-cv"><strong>Resume / CV</strong></a>
+  <a href="https://portfolio.lemuel-abellana.dev/download-cv"><strong>Resume / CV (PDF)</strong></a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/lemzyy/"><strong>LinkedIn</strong></a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="mailto:lemuelabellana84@gmail.com"><strong>Email</strong></a>
 </p>
 
-> **Full-Stack & Applied AI Engineer** · BSIT Healthcare Technologies, University of the Immaculate Conception (Davao City, PH) · **DOST-SEI Scholar (2023–2027)** · **TESDA WorldSkills Regional Cybersecurity Champion**
->
-> Lead Software Engineer for university-wide systems at **UIC** and product builder at **Marian TBI**. I architect and ship grounded **RAG AI pipelines**, **Laravel / Next.js web platforms**, and **Web3 / healthcare applications**—from system design to self-hosted Linux deployment.
->
-> **Open to:** Software Engineering, Full-Stack, and Applied AI roles & 2027 internships (Remote · Hybrid · PH).
+> I build production **TypeScript** and **PHP (Laravel)** systems, grounded **RAG AI pipelines**, and **Web3 / healthcare** applications—owning architecture, backend data modeling, frontend UX, and self-hosted Linux deployment. Currently **Lead Software Engineer** for university-wide systems at **UIC** and **Lead Developer** at **Marian TBI**.
+
+| Focus | Core Stack | Honors & Credentials | Availability |
+| :--- | :--- | :--- | :--- |
+| Full-Stack Web · Applied AI · Healthcare Tech | **TypeScript**, **PHP (Laravel)**, Next.js, React, Flutter | **DOST-SEI Scholar** (`2023–2027`) · **TESDA Regional Cybersec Champion** | **2027 SWE, Full-Stack & AI Roles / Internships** *(Remote · Hybrid · PH)* |
 
 ---
 
-### Selected Engineering Work
+### Architecture Spotlights
 
-- **LUSOG — Functional Foods PH RAG Chatbot** · *Lead Programmer · Capstone (Passed Final Defense)* · [Case Index](https://portfolio.lemuel-abellana.dev/projects)  
-  End-to-end Retrieval-Augmented Generation chatbot grounded in verified Philippine Functional Foods scientific records. Engineered a 6-stage **n8n** ingestion pipeline with **ChromaDB**, **Ollama**, cross-encoder reranking, multi-agent orchestration, and guardrails; self-hosted on a **Contabo VPS** over HTTPS via **Open WebUI** and evaluated with 20 external testers.  
-  <sub>**Stack:** n8n · ChromaDB · Ollama · Open WebUI · Docker · Nginx · Linux VPS</sub>
+#### `01` · LUSOG — Grounded Functional Foods RAG Pipeline
+*Lead Programmer · Capstone (Passed Final Defense)* · [Case Index](https://portfolio.lemuel-abellana.dev/projects)
 
-- **The Guilds — Club Fair & OSAD Platform** · *Head of System Development, USG · Apr – Dec 2026* · [Leadership](https://portfolio.lemuel-abellana.dev/leadership)  
-  Centralized institutional platform built for the University Student Government (**USG**), **Club Fair**, and **OSAD** to unify student organization onboarding, event coordination, and administrative clearance workflows.  
-  <sub>**Stack:** Laravel · Inertia.js · React · PHP · MySQL</sub>
+- **Problem:** Consumer nutrition questions around Philippine functional foods suffer from LLM hallucinations when answers are not strictly anchored to verified scientific literature.
+- **Architecture:** Built a 6-stage **n8n** ingestion and retrieval pipeline backed by **ChromaDB** and **Ollama**, pairing cross-encoder reranking with multi-agent orchestration and citation guardrails.
+- **Delivery:** Self-hosted via **Docker**, **Nginx**, and **Open WebUI** over HTTPS on a **Contabo Linux VPS** and validated with 20 external testers.
+- **Stack:** `n8n` · `ChromaDB` · `Ollama` · `Open WebUI` · `Docker` · `Nginx` · `Linux VPS`
 
-- **[AyudaChain Davao](https://github.com/LemuelAbellana/-AyudaChain-Davao)** · *Web3 Aid Traceability PoC · Train the Trainers Program*  
-  Blockchain-backed government aid prototype providing end-to-end peso traceability from LGUs to neighborhood stores while keeping beneficiary data private. Implements **OpenZeppelin `AccessControl`** on-chain PHP voucher minting, wallet-free QR redemption, merchant settlement, and a login-free `/public` audit dashboard deployed on Ethereum Sepolia.  
-  <sub>**Stack:** Solidity · Hardhat · OpenZeppelin · Next.js · wagmi · viem · RainbowKit</sub>
+#### `02` · [AyudaChain Davao](https://github.com/LemuelAbellana/-AyudaChain-Davao) — Privacy-Preserving Aid Traceability
+*Full-Stack & Smart Contract PoC · Train the Trainers Program*
 
-- **Institutional Systems — [ITSO IP Management](https://github.com/LemuelAbellana/ITSO2), [FHIR Healthcare Demo](https://github.com/LemuelAbellana/FHIR) & [RPIC](https://portfolio.lemuel-abellana.dev/projects)** · *Lead Software Engineer, UIC*  
-  Digitized UIC's **ITSO** intellectual property intake and review workflow (**Laravel / Livewire**), built an **HL7 FHIR R4** encrypted patient record and append-only audit service (`PHPStan` + `Pint` + CI), and delivered the **RPIC** research defense and archiving PWA aligned with **PAASCU** accreditation standards.  
-  <sub>**Stack:** Laravel · Livewire · HL7 FHIR R4 · MySQL · PWA</sub>
+- **Problem:** Local government cash-aid programs need public peso traceability from disbursement to neighborhood merchants without exposing beneficiary identities or requiring crypto wallets.
+- **Architecture:** Implemented **Solidity** contracts with **OpenZeppelin `AccessControl`** for on-chain PHP voucher minting, wallet-free QR redemption, merchant settlement, and a login-free `/public` audit dashboard.
+- **Delivery:** Full **Hardhat** + **Next.js / TypeScript** (`wagmi`, `viem`, `RainbowKit`) dApp deployed and verified on Ethereum Sepolia.
+- **Stack:** `TypeScript` · `Next.js` · `Solidity` · `Hardhat` · `OpenZeppelin` · `wagmi / viem`
 
-- **[Ayo-ayo — Smart Green Computing & E-Waste](https://github.com/LemuelAbellana/Q2_AyoAyo_Abellana_Jamora_Fernando)** · *AI-Integrated Mobile Application*  
-  Mobile application promoting e-waste mitigation through structured device recycling, donation, and resale workflows paired with grounded sustainability Q&A powered by **Gemini Flash** and a **Laravel** backend.  
-  <sub>**Stack:** Flutter · Dart · Laravel · PHP · Gemini API</sub>
+#### `03` · Institutional & Healthcare Engineering — [ITSO2](https://github.com/LemuelAbellana/ITSO2) · [FHIR](https://github.com/LemuelAbellana/FHIR) · The Guilds · RPIC
+*Lead Software Engineer, UIC (`2024–Present`) · Head of System Development, USG (`Apr–Dec 2026`)* · [Leadership](https://portfolio.lemuel-abellana.dev/leadership)
 
-- **[Patunay — On-Chain Credential Verification](https://github.com/LemuelAbellana/Patunay-Workshop-Solutions) & [Developer Portfolio](https://github.com/LemuelAbellana/Portfolio_NextJS-For-Requirement-Purposes-)** · *Sui Builders Program Davao*  
-  Tamper-evident credential verification prototype built with **Sui Move** smart contracts (`credentials.move`, `verifier_roles.move`) and **Laravel / Svelte**, alongside my custom **Next.js 15 / React 19** portfolio ([live site](https://portfolio.lemuel-abellana.dev/)).  
-  <sub>**Stack:** Sui Move · Laravel · Svelte · Next.js 15 · TypeScript · Tailwind CSS</sub>
+- **University Production Platforms:** Shipped **The Guilds** (*Laravel · Inertia.js · React · MySQL*) for USG Club Fair & OSAD clearance workflows, digitized **ITSO** intellectual property intake and review ([ITSO2](https://github.com/LemuelAbellana/ITSO2), *Laravel · Livewire*), and built the **PAASCU**-aligned **RPIC** research defense and archiving PWA.
+- **Healthcare Interoperability:** Built an **HL7 FHIR R4** patient intake and transmission service ([FHIR](https://github.com/LemuelAbellana/FHIR)) featuring encrypted Eloquent attributes, append-only audit trails, and automated **PHPStan** + **Pint** CI checks.
+- **Stack:** `PHP` · `Laravel` · `Livewire` · `Inertia.js` · `React` · `TypeScript` · `HL7 FHIR R4` · `MySQL`
+
+---
+
+### Shipped Public Repositories
+
+| Repository | Domain | Stack | What It Proves |
+| :--- | :--- | :--- | :--- |
+| [**Ayo-ayo**](https://github.com/LemuelAbellana/Q2_AyoAyo_Abellana_Jamora_Fernando) | Sustainability Mobile App | `Dart` · `Flutter` · `PHP` · `Laravel` · `Gemini API` | Device recycling, donation, and resale workflows with grounded sustainability Q&A. |
+| [**Patunay**](https://github.com/LemuelAbellana/Patunay-Workshop-Solutions) | Web3 Credential Vault | `PHP` · `Laravel` · `Svelte` · `Sui Move` | On-chain credential & role verification (`credentials.move`, `verifier_roles.move`). |
+| [**Portfolio**](https://github.com/LemuelAbellana/Portfolio_NextJS-For-Requirement-Purposes-) | Personal Site & CV Portal | `TypeScript` · `Next.js 15` · `React 19` · `Tailwind` | Production portfolio, interactive project index, and direct PDF CV endpoint ([live](https://portfolio.lemuel-abellana.dev/)). |
+| [**Cardesk**](https://github.com/LemuelAbellana/MobileApp_for_Cars) | Inventory Mobile Client | `TypeScript` · `React Native` · `Expo` · `PHP` | Cross-platform vehicle inventory client backed by a PHP REST API and test suite. |
 
 ---
 
@@ -54,29 +68,23 @@
 
 | Domain | Technologies |
 | :--- | :--- |
-| **Languages** | `TypeScript` `JavaScript (ES6+)` `PHP` `Python` `Dart` `Solidity` `Move` |
-| **Web & Mobile** | `Laravel` `Livewire` `Inertia.js` `React` `Next.js` `Svelte` `Node.js` `Express.js` `Flutter` `PWAs` |
-| **AI & RAG** | `n8n` `ChromaDB` `Ollama` `Open WebUI` `Gemini API` `Cross-Encoder Reranking` `Multi-Agent Orchestration` |
+| **Primary Languages** | `TypeScript` `PHP` `JavaScript (ES6+)` `Dart` `Solidity` `Move` `Python` |
+| **Web & Mobile** | `Laravel` `Livewire` `Inertia.js` `Next.js` `React` `Svelte` `Node.js` `Express.js` `Flutter` `Expo` |
+| **AI & RAG** | `n8n` `ChromaDB` `Ollama` `Open WebUI` `Gemini API` `Cross-Encoder Reranking` |
 | **Web3 & Healthcare** | `Hardhat` `OpenZeppelin` `wagmi / viem` `Sui Move` `HL7 FHIR R4` |
-| **Data & Infra** | `MySQL` `PostgreSQL` `MongoDB` `Docker` `Nginx` `Linux VPS` `GitHub Actions` |
+| **Data & Infrastructure** | `MySQL` `PostgreSQL` `MongoDB` `Docker` `Nginx` `Linux VPS` `GitHub Actions` |
 
 ---
 
 ### Leadership & Recognition
 
-**Engineering & Leadership**
-- **Lead Software Engineer** — University of the Immaculate Conception *(Jul 2024 – Present)*; lead the dev team delivering institutional platforms for ITSO, RPIC, and UIC DOST scholars.
-- **Lead Developer, Incubatee** — Marian TBI *(Jan 2026 – Present)*; own startup software architecture through deployment.
-- **Head of System Development** — University Student Government, UIC *(Apr – Dec 2026)*; architected *The Guilds* for Club Fair & OSAD.
-- **Chief Marketing Officer (prev. Vice Mayor & COO)** — Google Developer Groups on Campus, UIC *(Jul 2025 – Dec 2026)*; organized technical workshops and regional tech community partnerships.
-- **Project Lead** — NSTP CWTS *(2023 – 2024)*; led *DIGISKWELA* digital literacy for 54 Grade 6 students and 3 community extension projects.
-
-**Honors, Competitions & Programs**
-- **TESDA WorldSkills** — Regional Cybersecurity Champion (Region XI) & District Champion
-- **DOST-SEI Undergraduate Scholar** *(2023 – 2027)* · Region XI Top 100 Scholars Leadership Camp
-- **NASA Space Apps Challenge 2025** — Global Hackathon Team Builder
-- **AI Engineering Training** — DurianPy Davao
-- **Web3 & Blockchain Train the Trainers** *(May – Jun 2026)* · **Sui Builders Program Davao** *(Apr 2026)*
+| Experience | Honors & Competitive Programs |
+| :--- | :--- |
+| **Lead Software Engineer** — UIC *(`Jul 2024 – Present`)*<br /><sub>Lead the dev team shipping university-wide ITSO, RPIC & DOST Scholar systems.</sub> | **TESDA WorldSkills** — Regional Cybersecurity Champion *(Region XI)* & District Champion |
+| **Lead Developer, Incubatee** — Marian TBI *(`Jan 2026 – Present`)*<br /><sub>Own startup product engineering from architecture to deployment.</sub> | **DOST-SEI Undergraduate Scholar** *(`2023 – 2027`)* · Region XI Top 100 Scholars Leadership Camp |
+| **Head of System Development** — USG, UIC *(`Apr – Dec 2026`)*<br /><sub>Architected *The Guilds* for Club Fair & OSAD administration.</sub> | **NASA Space Apps Challenge 2025** · **AI Engineering Training** *(DurianPy Davao)* |
+| **CMO (prev. Vice Mayor & COO)** — GDG on Campus UIC *(`2025 – 2026`)*<br /><sub>Organized developer workshops and regional tech community partnerships.</sub> | **Web3 Train the Trainers** *(`2026`)* · **Sui Builders Program Davao** *(`2026`)* |
+| **Project Lead** — NSTP CWTS *(`2023 – 2024`)*<br /><sub>Led *DIGISKWELA* digital literacy for 54 Grade 6 students.</sub> | |
 
 ---
 
@@ -84,7 +92,7 @@
 
 <div align="center">
 
-<!-- Rendered from local committed SVGs refreshed daily by GitHub Actions -->
+<!-- Theme-aware local SVGs refreshed daily by GitHub Actions -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="assets/streak-light.svg" />
@@ -101,7 +109,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LemuelAbellana/LemuelAbellana/output/github-contribution-grid-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/LemuelAbellana/LemuelAbellana/output/github-contribution-grid-snake.svg" />
-  <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/LemuelAbellana/LemuelAbellana/output/github-contribution-grid-snake.svg" />
+  <img alt="Contribution graph snake animation" src="https://raw.githubusercontent.com/LemuelAbellana/LemuelAbellana/output/github-contribution-grid-snake.svg" />
 </picture>
 
 </div>
@@ -109,12 +117,21 @@
 ---
 
 <p align="center">
-  <a href="https://portfolio.lemuel-abellana.dev/"><img src="https://img.shields.io/badge/Portfolio-0B1F3A?style=flat-square&logo=vercel&logoColor=C9A227" alt="Portfolio" /></a>
-  <a href="https://portfolio.lemuel-abellana.dev/download-cv"><img src="https://img.shields.io/badge/Resume%20%2F%20CV-0B1F3A?style=flat-square&logo=readthedocs&logoColor=C9A227" alt="Resume / CV" /></a>
-  <a href="https://www.linkedin.com/in/lemzyy/"><img src="https://img.shields.io/badge/LinkedIn-0B1F3A?style=flat-square&logo=linkedin&logoColor=C9A227" alt="LinkedIn" /></a>
-  <a href="mailto:lemuelabellana84@gmail.com"><img src="https://img.shields.io/badge/Email-0B1F3A?style=flat-square&logo=gmail&logoColor=C9A227" alt="Email" /></a>
+  <a href="https://portfolio.lemuel-abellana.dev/"><strong>Portfolio ↗</strong></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://portfolio.lemuel-abellana.dev/download-cv"><strong>Curriculum Vitae (PDF) ↗</strong></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/lemzyy/"><strong>LinkedIn ↗</strong></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="mailto:lemuelabellana84@gmail.com"><strong>lemuelabellana84@gmail.com</strong></a>
 </p>
 
-<p align="center">
-  <sub><i>Padayon</i> — building with purpose, from Davao.</sub>
-</p>
+<div align="center">
+  <a href="https://portfolio.lemuel-abellana.dev/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg" />
+      <img width="100%" src="assets/footer-light.svg" alt="Padayon — Building reliable systems from Davao City, PH" />
+    </picture>
+  </a>
+</div>

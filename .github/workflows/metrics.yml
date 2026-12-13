@@ -36,9 +36,9 @@ jobs:
             fi
           }
 
-          # Top Languages (Light & Dark) — hide vendored/generated noise
-          fetch "https://github-readme-stats.vercel.app/api/top-langs/?username=LemuelAbellana&layout=compact&langs_count=6&hide=cython,c,blade&title_color=0B1F3A&text_color=1F2328&bg_color=00000000&hide_border=true" assets/top-langs-light.svg
-          fetch "https://github-readme-stats.vercel.app/api/top-langs/?username=LemuelAbellana&layout=compact&langs_count=6&hide=cython,c,blade&title_color=C9A227&text_color=E6EDF3&bg_color=00000000&hide_border=true" assets/top-langs-dark.svg
+          # Top Languages (Light & Dark) — exclude nerpos-python virtualenv bloat and blend repo/byte weights
+          fetch "https://github-readme-stats.vercel.app/api/top-langs/?username=LemuelAbellana&layout=compact&langs_count=6&exclude_repo=nerpos-python&hide=cython,c,css,html,cmake,c%2B%2B&size_weight=0.5&count_weight=0.5&title_color=0B1F3A&text_color=1F2328&bg_color=00000000&hide_border=true" assets/top-langs-light.svg
+          fetch "https://github-readme-stats.vercel.app/api/top-langs/?username=LemuelAbellana&layout=compact&langs_count=6&exclude_repo=nerpos-python&hide=cython,c,css,html,cmake,c%2B%2B&size_weight=0.5&count_weight=0.5&title_color=C9A227&text_color=E6EDF3&bg_color=00000000&hide_border=true" assets/top-langs-dark.svg
 
           # Contribution Streak (Light & Dark)
           fetch "https://streak-stats.demolab.com/?user=LemuelAbellana&theme=transparent&ring=C9A227&fire=9A7B16&currStreakLabel=0B1F3A&sideLabels=1F2328&currStreakNum=0B1F3A&sideNums=1F2328&dates=59636E&stroke=D0D7DE&background=00000000&hide_border=true" assets/streak-light.svg
