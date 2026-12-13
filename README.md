@@ -1,181 +1,110 @@
-<!-- Self-hosted editorial SVG hero banner (save header-v4 as assets/header.svg) -->
 <div align="center">
-  <img width="100%" src="assets/header.svg" alt="Lemuel G. Abellana — Full Stack & AI Developer" />
+  <a href="https://portfolio.lemuel-abellana.dev/">
+    <img width="100%" src="assets/header.svg" alt="Lemuel G. Abellana — Full Stack & AI Developer" />
+  </a>
 </div>
-
-<br />
-
-<div align="center">
-  <a href="https://portfolio.lemuel-abellana.dev/"><img src="https://img.shields.io/badge/Portfolio-1B4D3E?style=for-the-badge&logo=vercel&logoColor=F4F1EA" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/lemzyy/"><img src="https://img.shields.io/badge/LinkedIn-1B4D3E?style=for-the-badge&logo=linkedin&logoColor=F4F1EA" alt="LinkedIn" /></a>
-  <a href="mailto:lemuelabellana84@gmail.com"><img src="https://img.shields.io/badge/Email-1B4D3E?style=for-the-badge&logo=gmail&logoColor=F4F1EA" alt="Email" /></a>
-  <a href="https://github.com/LemuelAbellana"><img src="https://img.shields.io/badge/GitHub-1B4D3E?style=for-the-badge&logo=github&logoColor=F4F1EA" alt="GitHub" /></a>
-</div>
-
-<br />
 
 <p align="center">
-  BS Information Technology student specializing in <b>Healthcare Technologies</b> at the <b>University of the Immaculate Conception</b>.<br />
-  I architect and ship end-to-end <b>RAG AI systems</b>, <b>Solidity Web3 applications</b>, and <b>institutional PWAs</b> — from system design to self-hosted Linux VPS deployment.
+  <a href="https://portfolio.lemuel-abellana.dev/"><strong>Portfolio</strong></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/lemzyy/"><strong>LinkedIn</strong></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="mailto:lemuelabellana84@gmail.com"><strong>Email</strong></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://github.com/LemuelAbellana"><strong>GitHub</strong></a>
 </p>
 
----
+<br />
 
-### Engineering Focus
+> **Full Stack & AI Developer** · BSIT Healthcare Technologies at the University of the Immaculate Conception (Davao City, PH).  
+> I design and ship grounded **RAG AI pipelines**, **Solidity Web3 applications**, and **institutional web systems**—from architecture to self-hosted Linux VPS deployment.
+
+<br />
+
+### Selected Work
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <b>Applied AI &amp; RAG Automation</b><br />
-      <sub>Building grounded <b>Retrieval-Augmented Generation</b> pipelines using <b>n8n</b>, <b>ChromaDB</b>, <b>Ollama</b>, <b>Open WebUI</b>, and <b>Gemini 2.5 Flash</b> with cross-encoder reranking and multi-agent orchestration.</sub>
+      <strong>LUSOG — Functional Foods PH RAG Chatbot</strong><br />
+      <sub><code>Lead Programmer</code> · <code>Capstone (Passed Final Defense)</code></sub><br /><br />
+      End-to-end Retrieval-Augmented Generation chatbot grounded in verified Philippine Functional Foods scientific records. Engineered a 6-stage <strong>n8n</strong> ingestion pipeline with <strong>ChromaDB</strong>, <strong>Ollama</strong>, cross-encoder reranking, and multi-agent orchestration; self-hosted on a <strong>Contabo VPS</strong> with <strong>Open WebUI</strong> over HTTPS for 20 external testers.<br /><br />
+      <code>RAG</code> <code>n8n</code> <code>ChromaDB</code> <code>Ollama</code> <code>Open WebUI</code> <code>Linux VPS</code>
     </td>
     <td width="50%" valign="top">
-      <b>Web3 &amp; Smart Contracts</b><br />
-      <sub>Developing transparent <b>Solidity</b> smart contracts (<b>Foundry / Hardhat</b>) and <b>Next.js</b> dApps for on-chain aid traceability, QR voucher redemption, and tamper-evident document verification.</sub>
+      <strong>The Guilds — Club Fair &amp; OSAD System</strong><br />
+      <sub><code>Head of System Development (USG)</code> · <code>Apr – Dec 2026</code></sub><br /><br />
+      Centralized institutional platform built for the University Student Government (<strong>USG</strong>), <strong>Club Fair</strong>, and the Office of Student Affairs and Discipline (<strong>OSAD</strong>). Unifies student organization workflows, event coordination, and administrative processes into a single system.<br /><br />
+      <code>Laravel</code> <code>Inertia.js</code> <code>React</code> <code>PHP</code> <code>MySQL</code>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <b>Full Stack &amp; Institutional PWAs</b><br />
-      <sub>Shipping production web apps across <b>Laravel (Inertia / Livewire)</b>, <b>React / TypeScript</b>, and <b>Node.js / Express</b>, digitizing university IP, research, and healthcare workflows.</sub>
+      <strong>AyudaChain Davao</strong><br />
+      <sub><code>Web3 Aid Distribution</code> · <code>Train the Trainers Program</code></sub><br /><br />
+      Blockchain-backed government aid platform providing end-to-end peso traceability from LGUs to neighborhood stores while keeping beneficiary data private. Features on-chain PHP voucher minting, wallet-free QR redemption, merchant settlement, and a login-free <code>/public</code> transparency dashboard.<br /><br />
+      <code>Solidity</code> <code>Next.js</code> <code>On-Chain Vouchers</code> <code>QR Payments</code>
     </td>
     <td width="50%" valign="top">
-      <b>Self-Hosted Infrastructure</b><br />
-      <sub>Provisioning and securing containerized stacks on <b>Linux VPS (Contabo)</b> with <b>Docker</b>, <b>Nginx</b>, and <b>HTTPS</b> for real-world multi-stakeholder evaluation.</sub>
+      <strong><a href="https://github.com/LemuelAbellana/ChainVault">ChainVault</a> &amp; <a href="https://github.com/LemuelAbellana/ChainVault_NextJS">Next.js dApp</a></strong><br />
+      <sub><code>Web3 Credential Vault</code> · <code>Active Build</code></sub><br /><br />
+      Tamper-evident certificate and credential verification system anchoring document hashes on <strong>Polygon</strong> using <strong>Solidity</strong> and <strong>Foundry</strong>, paired with a <strong>Next.js</strong> dApp for seamless on-chain issuance and public verification.<br /><br />
+      <code>Solidity</code> <code>Foundry</code> <code>Polygon</code> <code>Next.js</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>Ayo-ayo — Smart Green Computing &amp; E-Waste</strong><br />
+      <sub><code>AI-Integrated Mobile Application</code></sub><br /><br />
+      <strong>RAG</strong>-powered mobile application built with <strong>Gemini 2.5 Flash</strong> to promote e-waste mitigation and sustainability through structured device recycling, donation, and resale workflows paired with grounded community knowledge-sharing.<br /><br />
+      <code>RAG</code> <code>Gemini 2.5 Flash</code> <code>Mobile App</code>
+    </td>
+    <td width="50%" valign="top">
+      <strong>Institutional PWAs — ITSO &amp; <a href="https://github.com/LemuelAbellana/RPICV2">RPICV2</a></strong><br />
+      <sub><code>University of the Immaculate Conception</code></sub><br /><br />
+      Digitized Intellectual Property intake and tracking for UIC's <strong>ITSO</strong>, alongside a centralized <strong>RPIC</strong> research management PWA handling defense scheduling, archiving, and publication workflows aligned with <strong>PAASCU</strong> accreditation standards.<br /><br />
+      <code>PWA</code> <code>Full Stack</code> <code>Institutional Systems</code>
     </td>
   </tr>
 </table>
 
----
+<br />
 
-### Featured Projects
+### Technical Stack
+
+| Domain | Technologies |
+| :--- | :--- |
+| **Languages** | `TypeScript` `JavaScript (ES6+)` `PHP` `Java` `Solidity` `HTML5` `CSS3` |
+| **Web & Full Stack** | `Laravel` `Inertia.js` `Livewire` `React` `Next.js` `Node.js` `Express.js` `PWAs` |
+| **AI & RAG** | `n8n` `ChromaDB` `Ollama` `Open WebUI` `Gemini 2.5 Flash` `Cross-Encoder Reranking` `Multi-Agent Orchestration` |
+| **Web3** | `Solidity` `Foundry` `Hardhat` `wagmi / viem` `Polygon` |
+| **Data & Infra** | `MySQL` `PostgreSQL` `MongoDB` `Docker` `Nginx` `Linux VPS (Contabo)` `HTTPS` |
+
+<br />
+
+### Leadership & Recognition
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4>LUSOG: Functional Foods PH RAG Chatbot</h4>
-      <sub><b>Lead Programmer · Capstone (Passed Final Defense)</b></sub><br /><br />
-      End-to-end <b>RAG</b> chatbot grounded in verified Philippine Functional Foods scientific records. Engineered a <b>6-stage n8n ingestion pipeline</b> with <b>ChromaDB</b>, <b>Ollama</b>, cross-encoder reranking, multi-agent orchestration, and guardrails; deployed on a <b>Contabo VPS</b> with <b>Open WebUI</b> over HTTPS for 20 external testers.<br /><br />
-      <img src="https://img.shields.io/badge/RAG-1B4D3E?style=flat-square&logoColor=F4F1EA" />
-      <img src="https://img.shields.io/badge/n8n-B84A27?style=flat-square&logo=n8n&logoColor=F4F1EA" />
-      <img src="https://img.shields.io/badge/ChromaDB-1B4D3E?style=flat-square&logoColor=F4F1EA" />
-      <img src="https://img.shields.io/badge/Ollama-B84A27?style=flat-square&logo=ollama&logoColor=F4F1EA" />
+      <strong>Leadership &amp; Community</strong><br /><br />
+      • <strong>Head of System Development</strong> — University Student Government (UIC), <i>Apr – Dec 2026</i>; architected <em>The Guilds</em> for Club Fair &amp; OSAD.<br />
+      • <strong>Vice Mayor</strong> — Google Developer Groups on Campus (UIC), <i>2025 – 2026</i>; co-led workshops and cross-org partnerships.<br />
+      • <strong>Program Spearheader</strong> — NSTP CWTS; led <em>DIGISKWELA</em> for 54 Grade 6 students &amp; 3 community extension projects.
     </td>
     <td width="50%" valign="top">
-      <h4>AyudaChain Davao</h4>
-      <sub><b>Web3 Aid Distribution · Train the Trainers Program</b></sub><br /><br />
-      <b>Web3 government aid platform</b> providing end-to-end peso traceability from LGUs to neighborhood stores on-chain while keeping beneficiary data private. Features a 4-role workflow: on-chain PHP voucher minting, wallet-free QR redemption, merchant QR settlement, and a login-free <code>/public</code> audit dashboard.<br /><br />
-      <img src="https://img.shields.io/badge/Solidity-1B4D3E?style=flat-square&logo=solidity&logoColor=F4F1EA" />
-      <img src="https://img.shields.io/badge/Next.js-B84A27?style=flat-square&logo=nextdotjs&logoColor=F4F1EA" />
-      <img src="https://img.shields.io/badge/On--Chain%20Vouchers-1B4D3E?style=flat-square&logoColor=F4F1EA" />
-      <img src="https://img.shields.io/badge/QR%20Payments-B84A27?style=flat-square&logoColor=F4F1EA" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/LemuelAbellana/ChainVault">ChainVault</a> &amp; <a href="https://github.com/LemuelAbellana/ChainVault_NextJS">Next.js dApp</a></h4>
-      <sub><b>Web3 Credential &amp; Certificate Vault · Active Build</b></sub><br /><br />
-      Tamper-evident credential and certificate verification system anchoring document hashes on <b>Polygon</b> using <b>Solidity + Foundry</b>, paired with a <b>Next.js</b> front-end dApp for seamless on-chain issuance and instant public verification.<br /><br />
-      <img src="https://img.shields.io/badge/Solidity-1B4D3E?style=flat-square&logo=solidity&logoColor=F4F1EA" />
-      <img src="https://img.shields.io/badge/Foundry-B84A27?style=flat-square&logoColor=F4F1EA" />
-      <img src="https://img.shields.io/badge/Polygon-1B4D3E?style=flat-square&logo=polygon&logoColor=F4F1EA" />
-      <img src="https://img.shields.io/badge/Next.js-B84A27?style=flat-square&logo=nextdotjs&logoColor=F4F1EA" />
-    </td>
-    <td width="50%" valign="top">
-      <h4>Ayo-ayo: Smart Green Computing &amp; E-Waste</h4>
-      <sub><b>AI-Integrated Mobile Application</b></sub><br /><br />
-      <b>RAG</b>-powered mobile app using <b>Gemini 2.5 Flash</b> to promote e-waste mitigation and sustainability through structured device recycling, donation, and resale workflows paired with grounded community knowledge-sharing.<br /><br />
-      <img src="https://img.shields.io/badge/RAG-1B4D3E?style=flat-square&logoColor=F4F1EA" />
-      <img src="https://img.shields.io/badge/Gemini%202.5%20Flash-B84A27?style=flat-square&logo=googlegemini&logoColor=F4F1EA" />
-      <img src="https://img.shields.io/badge/Mobile%20App-1B4D3E?style=flat-square&logoColor=F4F1EA" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>IP Management System (ITSO)</h4>
-      <sub><b>Institutional Progressive Web Application (PWA)</b></sub><br /><br />
-      Digitized Intellectual Property protection intake and status tracking for UIC's Innovation and Technology Support Office (<b>ITSO</b>), replacing manual paper workflows with centralized applicant and reviewer tracking.<br /><br />
-      <img src="https://img.shields.io/badge/PWA-1B4D3E?style=flat-square&logoColor=F4F1EA" />
-      <img src="https://img.shields.io/badge/Full%20Stack-B84A27?style=flat-square&logoColor=F4F1EA" />
-      <img src="https://img.shields.io/badge/Institutional-1B4D3E?style=flat-square&logoColor=F4F1EA" />
-    </td>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/LemuelAbellana/RPICV2">RPIC Research Management System</a></h4>
-      <sub><b>Institutional Progressive Web Application (PWA)</b></sub><br /><br />
-      Centralized university <b>PWA</b> for research defense scheduling, document archiving, and publication/seminar management with structured repository workflows and access controls aligned with <b>PAASCU</b> accreditation standards.<br /><br />
-      <img src="https://img.shields.io/badge/PWA-1B4D3E?style=flat-square&logoColor=F4F1EA" />
-      <img src="https://img.shields.io/badge/PAASCU%20Aligned-B84A27?style=flat-square&logoColor=F4F1EA" />
-      <img src="https://img.shields.io/badge/Institutional-1B4D3E?style=flat-square&logoColor=F4F1EA" />
+      <strong>Honors, Hackathons &amp; Credentials</strong><br /><br />
+      • <strong>DOST-SEI Undergraduate Scholar</strong> <i>(2023 – 2027)</i><br />
+      • <strong>NASA Space Apps Challenge 2025</strong> — International Participant<br />
+      • <strong>Web3 &amp; Blockchain Train the Trainers</strong> <i>(May – Jun 2026)</i><br />
+      • <strong>Sui Builders Program Davao</strong> <i>(Apr 2026)</i>
     </td>
   </tr>
 </table>
 
----
-
-### Tech Stack
-
-<div align="center">
-
-**Languages & Full Stack Web**  
-<img src="https://skillicons.dev/icons?i=ts,js,php,java,laravel,react,nextjs,nodejs,express,tailwind&theme=dark&perline=10" alt="Languages & Full Stack Web" /><br />
-<img src="https://img.shields.io/badge/Laravel%20Inertia-1B4D3E?style=flat-square&logo=inertia&logoColor=F4F1EA" />
-<img src="https://img.shields.io/badge/Laravel%20Livewire-B84A27?style=flat-square&logo=livewire&logoColor=F4F1EA" />
-<img src="https://img.shields.io/badge/PWAs-1B4D3E?style=flat-square&logoColor=F4F1EA" />
-<img src="https://img.shields.io/badge/RESTful%20APIs-B84A27?style=flat-square&logoColor=F4F1EA" />
-
 <br />
 
-**AI, RAG & Workflow Automation**  
-<img src="https://img.shields.io/badge/RAG%20Pipelines-1B4D3E?style=flat-square&logoColor=F4F1EA" />
-<img src="https://img.shields.io/badge/n8n-B84A27?style=flat-square&logo=n8n&logoColor=F4F1EA" />
-<img src="https://img.shields.io/badge/ChromaDB-1B4D3E?style=flat-square&logoColor=F4F1EA" />
-<img src="https://img.shields.io/badge/Ollama-B84A27?style=flat-square&logo=ollama&logoColor=F4F1EA" />
-<img src="https://img.shields.io/badge/Open%20WebUI-1B4D3E?style=flat-square&logoColor=F4F1EA" />
-<img src="https://img.shields.io/badge/Gemini%202.5%20Flash-B84A27?style=flat-square&logo=googlegemini&logoColor=F4F1EA" />
-<img src="https://img.shields.io/badge/Multi--Agent%20Orchestration-1B4D3E?style=flat-square&logoColor=F4F1EA" />
-
-<br />
-
-**Blockchain / Web3**  
-<img src="https://skillicons.dev/icons?i=solidity&theme=dark" alt="Solidity" /><br />
-<img src="https://img.shields.io/badge/Solidity-1B4D3E?style=flat-square&logo=solidity&logoColor=F4F1EA" />
-<img src="https://img.shields.io/badge/Foundry-B84A27?style=flat-square&logoColor=F4F1EA" />
-<img src="https://img.shields.io/badge/Hardhat-1B4D3E?style=flat-square&logoColor=F4F1EA" />
-<img src="https://img.shields.io/badge/wagmi%2Fviem-B84A27?style=flat-square&logoColor=F4F1EA" />
-<img src="https://img.shields.io/badge/Polygon-1B4D3E?style=flat-square&logo=polygon&logoColor=F4F1EA" />
-
-<br />
-
-**Databases & Infrastructure**  
-<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,docker,nginx,linux,ubuntu,git,github,vscode&theme=dark&perline=10" alt="Databases & Infrastructure" />
-
-</div>
-
----
-
-### Leadership, Credentials & Honors
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <b>Community &amp; Leadership</b><br /><br />
-      • <b>Vice Mayor</b> — GDG on Campus, UIC <i>(2025 – 2026)</i><br />
-      • <b>Program Spearheader</b> — NSTP CWTS, led <i>DIGISKWELA</i> for <b>54 Grade 6 students</b> &amp; 3 extension projects<br />
-      • <b>Club Mayor</b> — Virtual Initiative for Building Engagement (VIBE)
-    </td>
-    <td width="50%" valign="top">
-      <b>Certifications, Hackathons &amp; Honors</b><br /><br />
-      • <b>DOST-SEI Undergraduate Scholar</b> <i>(2023 – 2027)</i><br />
-      • <b>Web3 &amp; Blockchain Train the Trainers</b> <i>(May – Jun 2026)</i><br />
-      • <b>Sui Builders Program Davao</b> <i>(Apr 2026)</i><br />
-      • <b>NASA Space Apps Challenge 2025</b> — International Participant
-    </td>
-  </tr>
-</table>
-
----
-
-### GitHub in Numbers
+### GitHub Activity
 
 <div align="center">
 
@@ -199,18 +128,16 @@
 
 ---
 
-<div align="center">
+<p align="center">
+  <a href="https://portfolio.lemuel-abellana.dev/"><img src="https://img.shields.io/badge/Portfolio-1B4D3E?style=flat-square&logoColor=F4F1EA" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/lemzyy/"><img src="https://img.shields.io/badge/LinkedIn-1B4D3E?style=flat-square&logo=linkedin&logoColor=F4F1EA" alt="LinkedIn" /></a>
+  <a href="mailto:lemuelabellana84@gmail.com"><img src="https://img.shields.io/badge/Email-1B4D3E?style=flat-square&logo=gmail&logoColor=F4F1EA" alt="Email" /></a>
+  <a href="https://github.com/LemuelAbellana"><img src="https://img.shields.io/badge/GitHub-1B4D3E?style=flat-square&logo=github&logoColor=F4F1EA" alt="GitHub" /></a>
+  <a href="https://facebook.com/sen.gomz"><img src="https://img.shields.io/badge/Facebook-1B4D3E?style=flat-square&logo=facebook&logoColor=F4F1EA" alt="Facebook" /></a>
+  <a href="https://instagram.com/sen_gomz"><img src="https://img.shields.io/badge/Instagram-1B4D3E?style=flat-square&logo=instagram&logoColor=F4F1EA" alt="Instagram" /></a>
+</p>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-1B4D3E?style=for-the-badge&logo=vercel&logoColor=F4F1EA)](https://portfolio.lemuel-abellana.dev/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-1B4D3E?style=for-the-badge&logo=linkedin&logoColor=F4F1EA)](https://www.linkedin.com/in/lemzyy/)
-[![Email](https://img.shields.io/badge/Email-1B4D3E?style=for-the-badge&logo=gmail&logoColor=F4F1EA)](mailto:lemuelabellana84@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-1B4D3E?style=for-the-badge&logo=github&logoColor=F4F1EA)](https://github.com/LemuelAbellana)
-[![Facebook](https://img.shields.io/badge/Facebook-1B4D3E?style=for-the-badge&logo=facebook&logoColor=F4F1EA)](https://facebook.com/sen.gomz)
-[![Instagram](https://img.shields.io/badge/Instagram-1B4D3E?style=for-the-badge&logo=instagram&logoColor=F4F1EA)](https://instagram.com/sen_gomz)
-
-<br />
-
-<sub><i>Padayon</i> — building with purpose, from Davao.</sub><br />
-<sub><b>All for God's Glory</b></sub>
-
-</div>
+<p align="center">
+  <sub><i>Padayon</i> — building with purpose, from Davao.</sub><br />
+  <sub><strong>All for God's Glory</strong></sub>
+</p>
